@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b36">
+<title>MIME INTERNET | Admin Panel</title>
+<style>
+:root{--navy:#071b36;--blue:#1677ff;--bg:#f3f6fb;--ink:#17243a;--muted:#718096}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#071b36,#123d70);color:white;padding:22px 18px 26px;border-radius:0 0 24px 24px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:#1677ff;display:grid;place-items:center;font-size:23px}
+h1{font-size:20px;margin:0;letter-spacing:.5px}.sub{font-size:11px;color:#b8cce5;letter-spacing:1.3px;margin-top:3px}
+.admin{margin-left:auto;background:#164f37;color:#a9f1c7;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:700}
+main{max-width:850px;margin:auto;padding:18px}.welcome{font-size:18px;font-weight:700;margin:3px 0 4px}.hint{font-size:13px;color:var(--muted);margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:white;border:1px solid #e7edf5;border-radius:17px;padding:16px;box-shadow:0 5px 18px #102c5010}.label{font-size:12px;color:var(--muted)}.number{font-size:26px;font-weight:800;margin-top:7px}.blue{color:var(--blue)}
+.section-title{font-size:16px;font-weight:750;margin:23px 0 12px}.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.item{background:white;border:1px solid #e7edf5;border-radius:15px;padding:15px 12px;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-size:13px;font-weight:650;min-height:68px}.ico{width:36px;height:36px;border-radius:11px;background:#eaf2ff;color:#1268df;display:grid;place-items:center;font-size:18px;flex-shrink:0}
+.notice{margin-top:18px;background:#fff8e8;border:1px solid #f6e4b7;color:#765313;padding:13px;border-radius:13px;font-size:12px;line-height:1.6}
+footer{text-align:center;color:#8b97a8;font-size:11px;padding:25px}
+@media(min-width:650px){.stats{grid-template-columns:repeat(4,1fr)}.menu{grid-template-columns:repeat(3,1fr)}header{padding-left:max(18px,calc((100% - 814px)/2));padding-right:max(18px,calc((100% - 814px)/2))}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">⌁</div><div><h1>MIME INTERNET</h1><div class="sub">ISP ADMIN CONTROL PANEL</div></div><div class="admin">ADMIN</div></div></header>
+<main>
+<div class="welcome">স্বাগতম, Admin 👋</div>
+<p class="hint">আপনার ইন্টারনেট ব্যবসার ব্যবস্থাপনা এক জায়গায়।</p>
+<div class="stats">
+<div class="card"><div class="label">মোট গ্রাহক</div><div class="number blue">০</div></div>
+<div class="card"><div class="label">সক্রিয় সংযোগ</div><div class="number">০</div></div>
+<div class="card"><div class="label">বকেয়া বিল</div><div class="number">৳০</div></div>
+<div class="card"><div class="label">মাসিক আদায়</div><div class="number">৳০</div></div>
+</div>
+<div class="section-title">ম্যানেজমেন্ট মেনু</div>
+<div class="menu">
+<a class="item" href="#customers"><span class="ico">👥</span>গ্রাহক ব্যবস্থাপনা</a>
+<a class="item" href="#packages"><span class="ico">📦</span>ইন্টারনেট প্যাকেজ</a>
+<a class="item" href="#payments"><span class="ico">💳</span>ম্যানুয়াল পেমেন্ট</a>
+<a class="item" href="#billing"><span class="ico">🧾</span>মাসিক বিল</a>
+<a class="item" href="#connections"><span class="ico">📡</span>সংযোগ ব্যবস্থাপনা</a>
+<a class="item" href="#reports"><span class="ico">📊</span>রিপোর্ট ও হিসাব</a>
+<a class="item" href="#settings"><span class="ico">⚙️</span>সেটিংস</a>
+</div>
+<div class="notice"><strong>ডেমো সংস্করণ:</strong> এটি MIME INTERNET Admin Panel-এর প্রথম ডিজাইন। এখনো লগইন, ডাটাবেজ, গ্রাহক সংরক্ষণ বা পেমেন্ট যাচাই যুক্ত হয়নি। বাস্তব গ্রাহকের তথ্য এখানে লিখবেন না।</div>
+</main>
+<footer>© MIME INTERNET · ISP Management</footer>
+</body></html>
